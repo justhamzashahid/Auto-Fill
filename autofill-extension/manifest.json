@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "PTC Job Application Autofill",
+  "version": "1.0.0",
+  "description": "Automatically fills job application forms on PTC Careers",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://ptc.eightfold.ai/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://ptc.eightfold.ai/careers/apply*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["test-data.json"],
+      "matches": ["https://ptc.eightfold.ai/*"]
+    }
+  ]
+}

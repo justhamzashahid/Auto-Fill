@@ -1,0 +1,25 @@
+{
+  "resumeUrl": "https://example.com/resume.pdf",
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "phoneCountryCode": "US (+1)",
+  "phoneNumber": "5551234567",
+  "howDidYouHear": "LinkedIn",
+  "fullName": "John Michael Doe",
+  "disabilityStatus": "No, I Don't Have A Disability, Or A History/Record Of Having A Disability",
+  "veteranStatus": "I am not a protected veteran",
+  "willingToRelocate": "Yes",
+  "coverLetterUrl": "https://example.com/coverletter.pdf",
+  "currentAddress": {
+    "street": "123 Main Street",
+    "city": "San Francisco",
+    "state": "California",
+    "zipCode": "94101",
+    "country": "United States"
+  },
+  "desiredSalary": "150000",
+  "remoteWorkPreference": "Hybrid, 2-3 days in office",
+  "authorizedToWork": "Yes",
+  "requireSponsorship": "No"
+}
